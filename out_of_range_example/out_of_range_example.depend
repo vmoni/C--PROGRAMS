@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1772537916 source:e:\cadd_training\c++\out_of_range_example\main.cpp
+	<iostream>
+	<stdexcept>
+

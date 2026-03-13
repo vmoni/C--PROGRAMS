@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1769237440 source:e:\cadd_training\c++\struct_1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

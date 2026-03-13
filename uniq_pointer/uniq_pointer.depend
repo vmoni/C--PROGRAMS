@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1770206073 source:e:\cadd_training\c++\uniq_pointer\main.cpp
+	<iostream>
+	<memory>
+

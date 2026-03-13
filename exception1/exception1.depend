@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1772535610 source:e:\cadd_training\c++\exception1\main.cpp
+	<iostream>
+	<exception>
+

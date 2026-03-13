@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1772710975 source:e:\cadd_training\c++\thread_sum\main.cpp
+	<iostream>
+	<ctime>
+	<pthread.h>
+

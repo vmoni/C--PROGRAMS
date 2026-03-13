@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1769515760 source:e:\cadd_training\c++\vectors1\main.cpp
+	<iostream>
+	<vector>
+

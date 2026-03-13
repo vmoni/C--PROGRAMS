@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1769239173 source:e:\cadd_training\c++\self_struct\main.c
+	<stdio.h>
+	<stdlib.h>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1770637546 source:e:\cadd_training\c++\dynamic_memory_alloocation\main.cpp
+	<iostream>
+	<stdlib.h>
+

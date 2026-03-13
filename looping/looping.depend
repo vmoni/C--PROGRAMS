@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1769167907 source:e:\cadd_training\c++\looping\main.cpp
+	<iostream>
+	<cstdlib>
+
